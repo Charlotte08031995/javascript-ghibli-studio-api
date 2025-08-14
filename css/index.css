@@ -1,0 +1,54 @@
+html, *{
+    margin: 0;/*Para no luchar con espacios se le pone 0*/
+    padding: 0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;/*De esta manera se aplican la misma fuente a toda la página*/
+}
+
+.banner{
+    /*Mi imagen era muy grande, es decir la que elegí para el banner, me tocó poner 550 px en el height 
+    y 530px en title para que se vieran ambos, pero esa cantidad de px no es tan válida para todos los 
+    devices, así que se recomienda hacer uso de vh y por eso los cambié*/
+    background-image: url('https://gameover-pnx.com/wp-content/uploads/2024/08/690755-1536x960.jpg');
+    background-size: cover;/*Para que la imagen cubra o rellene todo el espaciado*/
+    text-align: center;
+    padding: 3rem;
+    color: white;
+    height: 80vh;
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-repeat: no-repeat;
+    align-items: center;
+}
+
+.title{
+    font-size: 35px;
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    height: 70vh;
+    transform: translateX(20px); /*Mi título, aunque centrado, se chocaba con las orejas de mi Vecino Totoro, 
+    esto me ermite llevarlo un poco a la derecha*/
+}
+
+.grid{
+    margin-top: 20px;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+} 
+
+.introduction{
+    margin-top: 20px;
+    text-align: center; /*Para centrar el texto*/
+}
+
+.film_poster{
+    width: 100%;
+}
